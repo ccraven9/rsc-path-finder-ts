@@ -99,7 +99,7 @@ class PathFinder {
         if (tile.overlay) {
             const tileDef = this.tiles[tile.overlay - 1];
 
-            if (tileDef.blocked) {
+            if (tileDef && tileDef.blocked) {
                 this.fillTile(x * TILE_SIZE, y * TILE_SIZE);
                 return;
             }

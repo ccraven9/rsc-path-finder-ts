@@ -1,11 +1,11 @@
 {
-  "name": "@2003scape/rsc-path-finder",
+  "name": "@2003scape/rsc-path-finder-ts",
   "version": "1.1.0",
   "description": "generate paths between points on a runescape classic map",
   "main": "./src/index.js",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/2003scape/rsc-path-finder.git"
+    "url": "git+https://github.com/ccraven9/rsc-path-finder-ts.git"
   },
   "keywords": [
     "runescape",
@@ -20,22 +20,22 @@
   "author": "2003Scape Team",
   "license": "AGPL-3.0+",
   "bugs": {
-    "url": "https://github.com/2003scape/rsc-path-finder/issues"
+    "url": "https://github.com/ccraven9/rsc-path-finder-ts/issues"
   },
-  "homepage": "https://github.com/2003scape/rsc-path-finder#readme",
+  "homepage": "https://github.com/ccraven9/rsc-path-finder-ts#readme",
   "dependencies": {
     "@misterhat/easystarjs": "^0.5.3",
-    "bitfield": "^4.0.0",
-    "ndarray": "^1.0.19"
+    "bitfield": "^5.0.1",
+    "ndarray": "^1.1.1"
   },
   "peerDependencies": {
-    "@2003scape/rsc-landscape": "^2.0.1"
+    "@2003scape/rsc-landscape": "github:ccraven9/rsc-landscape-ts#master"
   },
   "optionalDependencies": {
-    "canvas": "^2.6.1"
+    "canvas": "^3.2.3"
   },
   "devDependencies": {
     "@2003scape/rsc-config": "^1.0.1",
-    "@2003scape/rsc-landscape": "^2.0.1"
+    "@2003scape/rsc-landscape": "github:ccraven9/rsc-landscape-ts#master"
   }
 }
